@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Demirsoy Hukuk ve Danışmanlık Logosu">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield Background -->
+  <path d="M32 4 L56 12 V30 C56 45 45.5 55.5 32 60 C18.5 55.5 8 45 8 30 V12 Z" fill="#0f172a" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <!-- Inner Frame -->
+  <path d="M32 8.5 L51.5 15 V29.8 C51.5 42.3 42.8 51.2 32 55.2 C21.2 51.2 12.5 42.3 12.5 29.8 V15 Z" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.65"/>
+  <!-- Scales of Justice -->
+  <g stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Center Pillar -->
+    <line x1="32" y1="16" x2="32" y2="45"/>
+    <line x1="25" y1="45" x2="39" y2="45"/>
+    <circle cx="32" cy="15.5" r="2" fill="url(#goldGrad)"/>
+    <!-- Balance Beam -->
+    <path d="M18 23 Q32 20 46 23"/>
+    <!-- Left Scale -->
+    <line x1="19" y1="23" x2="15.5" y2="33"/>
+    <line x1="19" y1="23" x2="22.5" y2="33"/>
+    <path d="M14.5 33 Q19 37.5 23.5 33 Z" fill="url(#goldGrad)" fill-opacity="0.25"/>
+    <!-- Right Scale -->
+    <line x1="45" y1="23" x2="41.5" y2="33"/>
+    <line x1="45" y1="23" x2="48.5" y2="33"/>
+    <path d="M40.5 33 Q45 37.5 49.5 33 Z" fill="url(#goldGrad)" fill-opacity="0.25"/>
+  </g>
+</svg>
